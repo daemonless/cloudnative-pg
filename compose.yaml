@@ -1,0 +1,63 @@
+name: cloudnative-pg
+
+x-daemonless:
+  class: "cli"
+  title: "CloudNativePG"
+  icon: ":simple-postgresql:"
+  category: "Databases"
+  description: "CloudNativePG Kubernetes operator for managing highly available PostgreSQL clusters natively on FreeBSD Kubernetes."
+  upstream_url: "https://github.com/cloudnative-pg/cloudnative-pg"
+  web_url: "https://cloudnative-pg.io/"
+  user: "nonroot"
+  upstream_binary: false
+  mlock: false
+  appjail: false
+  community: "Discord:https://discord.gg/Kb9tkhecZT"
+  readme:
+    setup: |-
+      **CloudNativePG is a Kubernetes operator**, built to match upstream's container layout (`/operator/manager_amd64`, `/operator/manager_arm64`, `/manager` symlink, `USER 65532:65532`, `ENTRYPOINT ["/manager"]`) with three small FreeBSD compatibility patches (no-op `SetCoredumpFilter`, `CreateFifo` build tag, and skipping the Linux-only `/dev/shm` mount).
+
+      Install on FreeBSD Kubernetes by swapping only the operator image in upstream's release manifest:
+
+      ```bash
+      fetch -qo - https://raw.githubusercontent.com/cloudnative-pg/cloudnative-pg/release-1.31/releases/cnpg-1.31.0.yaml \
+        | sed 's|ghcr.io/cloudnative-pg/cloudnative-pg:1.31.0|ghcr.io/daemonless/cloudnative-pg:latest|g' \
+        | kubectl apply --server-side -f -
+      ```
+
+      Pair it with `ghcr.io/daemonless/cnpg-postgres:18` for the database pods (PostgreSQL on FreeBSD needs `allow.sysvipc` and UID/GID `1000`):
+
+      ```yaml
+      apiVersion: postgresql.cnpg.io/v1
+      kind: Cluster
+      metadata:
+        name: pg-cluster
+      spec:
+        instances: 2
+        imageName: ghcr.io/daemonless/cnpg-postgres:18
+        postgresUID: 1000
+        postgresGID: 1000
+        inheritedMetadata:
+          annotations:
+            org.freebsd.jail.allow.sysvipc: "true"
+        storage:
+          size: 10Gi
+      ```
+
+      To check the operator version directly with Podman:
+
+      ```bash
+      podman run --rm ghcr.io/daemonless/cloudnative-pg:latest version
+      ```
+  docs:
+    ports:
+      8080: "Prometheus metrics endpoint"
+      9443: "Kubernetes admission webhook endpoint"
+
+services:
+  cloudnative-pg:
+    image: ghcr.io/daemonless/cloudnative-pg:latest
+    container_name: cloudnative-pg
+    ports:
+      - "8080:8080"
+      - "9443:9443"
