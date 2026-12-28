@@ -1,0 +1,47 @@
+diff --git a/pkg/specs/volumes.go b/pkg/specs/volumes.go
+index 970dcd9..f3d9b5c 100644
+--- a/pkg/specs/volumes.go
++++ b/pkg/specs/volumes.go
+@@ -23,6 +23,7 @@ import (
+ 	"fmt"
+ 	"path"
+ 	"path/filepath"
++	"runtime"
+ 	"sort"
+ 	"strings"
+
+@@ -119,7 +120,9 @@ func createPostgresVolumes(
+ 			},
+ 		},
+ 		createEphemeralVolume(cluster),
+-		{
++	}
++	if runtime.GOOS != "freebsd" {
++		result = append(result, corev1.Volume{
+ 			Name: "shm",
+ 			VolumeSource: corev1.VolumeSource{
+ 				EmptyDir: &corev1.EmptyDirVolumeSource{
+@@ -127,7 +130,7 @@ func createPostgresVolumes(
+ 					SizeLimit: cluster.Spec.EphemeralVolumesSizeLimit.GetShmLimit(),
+ 				},
+ 			},
+-		},
++		})
+ 	}
+
+ 	if cluster.ShouldCreateWalArchiveVolume() {
+@@ -276,10 +279,12 @@ func CreatePostgresVolumeMounts(cfg VolumeMountsConfig) []corev1.VolumeMount {
+ 			Name:      "scratch-data",
+ 			MountPath: postgres.ScratchDataDirectory,
+ 		},
+-		{
++	}
++	if runtime.GOOS != "freebsd" {
++		volumeMounts = append(volumeMounts, corev1.VolumeMount{
+ 			Name:      "shm",
+ 			MountPath: "/dev/shm",
+-		},
++		})
+ 	}
+
+ 	if cluster.ShouldCreateWalArchiveVolume() {
