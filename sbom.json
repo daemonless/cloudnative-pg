@@ -1,0 +1,848 @@
+{
+  "generated": "2026-12-28T18:19:57Z",
+  "image": "cloudnative-pg",
+  "tags": {
+    "latest-amd64": {
+      "app_version": "1.31.0",
+      "arch": "amd64",
+      "generated": "2026-12-28T18:19:20Z",
+      "packages": {
+        "dotnet": [],
+        "freebsd": [
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-audit-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-blocklist",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-bzip2-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-certctl",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-clibs",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause"
+            ],
+            "name": "FreeBSD-dhclient",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-fetch",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-kerberos-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libarchive",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libbsdstat",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libcasper",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libexecinfo",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libldns",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libmagic",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-libucl",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-locales",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-mtree",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-ncurses-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-openssl",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-openssl-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-pam-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-pkg-bootstrap",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-rc",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-resolvconf",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-runtime",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-tcpd",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-ufs-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-utilities",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-xz-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "CDDL-1.0"
+            ],
+            "name": "FreeBSD-zfs-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "Zlib"
+            ],
+            "name": "FreeBSD-zlib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "PD"
+            ],
+            "name": "FreeBSD-zoneinfo",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-zstd-lib",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "MPL20"
+            ],
+            "name": "ca_root_nss",
+            "version": "3.135"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "jq",
+            "version": "1.8.2_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "oniguruma",
+            "version": "6.9.10_1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg",
+            "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.5"
+          }
+        ],
+        "go": [
+          {
+            "name": "github.com/Masterminds/semver/v3",
+            "purl": "",
+            "version": "v3.5.0"
+          },
+          {
+            "name": "github.com/acobaugh/osrelease",
+            "purl": "",
+            "version": "v0.1.0"
+          },
+          {
+            "name": "github.com/avast/retry-go/v5",
+            "purl": "",
+            "version": "v5.1.1"
+          },
+          {
+            "name": "github.com/beorn7/perks",
+            "purl": "",
+            "version": "v1.0.1"
+          },
+          {
+            "name": "github.com/cenkalti/backoff/v5",
+            "purl": "",
+            "version": "v5.0.3"
+          },
+          {
+            "name": "github.com/cespare/xxhash/v2",
+            "purl": "",
+            "version": "v2.3.0"
+          },
+          {
+            "name": "github.com/cloudnative-pg/barman-cloud",
+            "purl": "",
+            "version": "v0.7.0"
+          },
+          {
+            "name": "github.com/cloudnative-pg/cloudnative-pg",
+            "purl": "",
+            "version": "v1.31.0+dirty"
+          },
+          {
+            "name": "github.com/cloudnative-pg/cnpg-i",
+            "purl": "",
+            "version": "v0.6.0"
+          },
+          {
+            "name": "github.com/cloudnative-pg/machinery",
+            "purl": "",
+            "version": "v0.7.1"
+          },
+          {
+            "name": "github.com/davecgh/go-spew",
+            "purl": "",
+            "version": "v1.1.2-0.20180830191138-d8f796af33cc"
+          },
+          {
+            "name": "github.com/emicklei/go-restful/v3",
+            "purl": "",
+            "version": "v3.13.0"
+          },
+          {
+            "name": "github.com/evanphx/json-patch/v5",
+            "purl": "",
+            "version": "v5.9.11"
+          },
+          {
+            "name": "github.com/fsnotify/fsnotify",
+            "purl": "",
+            "version": "v1.9.0"
+          },
+          {
+            "name": "github.com/fxamacker/cbor/v2",
+            "purl": "",
+            "version": "v2.9.3"
+          },
+          {
+            "name": "github.com/go-logr/logr",
+            "purl": "",
+            "version": "v1.4.4"
+          },
+          {
+            "name": "github.com/go-logr/stdr",
+            "purl": "",
+            "version": "v1.2.2"
+          },
+          {
+            "name": "github.com/go-logr/zapr",
+            "purl": "",
+            "version": "v1.3.0"
+          },
+          {
+            "name": "github.com/go-openapi/jsonpointer",
+            "purl": "",
+            "version": "v1.0.1"
+          },
+          {
+            "name": "github.com/go-openapi/jsonreference",
+            "purl": "",
+            "version": "v1.0.1"
+          },
+          {
+            "name": "github.com/go-openapi/swag",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/cmdutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/conv",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/fileutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/jsonutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/loading",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/mangling",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/netutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/pools",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/stringutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/typeutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/go-openapi/swag/yamlutils",
+            "purl": "",
+            "version": "v0.29.2"
+          },
+          {
+            "name": "github.com/google/gnostic-models",
+            "purl": "",
+            "version": "v0.7.1"
+          },
+          {
+            "name": "github.com/google/uuid",
+            "purl": "",
+            "version": "v1.6.0"
+          },
+          {
+            "name": "github.com/gorilla/websocket",
+            "purl": "",
+            "version": "v1.5.4-0.20250319132907-e064f32e3674"
+          },
+          {
+            "name": "github.com/grpc-ecosystem/go-grpc-middleware/v2",
+            "purl": "",
+            "version": "v2.3.4"
+          },
+          {
+            "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
+            "purl": "",
+            "version": "v2.31.0"
+          },
+          {
+            "name": "github.com/jackc/pgpassfile",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/jackc/pgservicefile",
+            "purl": "",
+            "version": "v0.0.0-20240606120523-5a60cdf6a761"
+          },
+          {
+            "name": "github.com/jackc/pgx/v5",
+            "purl": "",
+            "version": "v5.13.0"
+          },
+          {
+            "name": "github.com/jackc/puddle/v2",
+            "purl": "",
+            "version": "v2.2.4"
+          },
+          {
+            "name": "github.com/json-iterator/go",
+            "purl": "",
+            "version": "v1.1.12"
+          },
+          {
+            "name": "github.com/kballard/go-shellquote",
+            "purl": "",
+            "version": "v0.0.0-20180428030007-95032a82bc51"
+          },
+          {
+            "name": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+            "purl": "",
+            "version": "v8.7.0"
+          },
+          {
+            "name": "github.com/lib/pq",
+            "purl": "",
+            "version": "v1.12.3"
+          },
+          {
+            "name": "github.com/mitchellh/go-ps",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/moby/spdystream",
+            "purl": "",
+            "version": "v0.5.1"
+          },
+          {
+            "name": "github.com/modern-go/concurrent",
+            "purl": "",
+            "version": "v0.0.0-20180306012644-bacd9c7ef1dd"
+          },
+          {
+            "name": "github.com/modern-go/reflect2",
+            "purl": "",
+            "version": "v1.0.3-0.20250322232337-35a7c28c31ee"
+          },
+          {
+            "name": "github.com/munnerz/goautoneg",
+            "purl": "",
+            "version": "v0.0.0-20191010083416-a7dc8b61c822"
+          },
+          {
+            "name": "github.com/pmezard/go-difflib",
+            "purl": "",
+            "version": "v1.0.1-0.20181226105442-5d4384ee4fb2"
+          },
+          {
+            "name": "github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring",
+            "purl": "",
+            "version": "v0.95.2"
+          },
+          {
+            "name": "github.com/prometheus/client_golang",
+            "purl": "",
+            "version": "v1.25.0"
+          },
+          {
+            "name": "github.com/prometheus/client_model",
+            "purl": "",
+            "version": "v0.6.3"
+          },
+          {
+            "name": "github.com/prometheus/common",
+            "purl": "",
+            "version": "v0.72.0"
+          },
+          {
+            "name": "github.com/prometheus/procfs",
+            "purl": "",
+            "version": "v0.22.0"
+          },
+          {
+            "name": "github.com/robfig/cron",
+            "purl": "",
+            "version": "v1.2.0"
+          },
+          {
+            "name": "github.com/sethvargo/go-password",
+            "purl": "",
+            "version": "v0.4.0"
+          },
+          {
+            "name": "github.com/spf13/cobra",
+            "purl": "",
+            "version": "v1.10.2"
+          },
+          {
+            "name": "github.com/spf13/pflag",
+            "purl": "",
+            "version": "v1.1.0"
+          },
+          {
+            "name": "github.com/thoas/go-funk",
+            "purl": "",
+            "version": "v0.9.3"
+          },
+          {
+            "name": "github.com/x448/float16",
+            "purl": "",
+            "version": "v0.8.4"
+          },
+          {
+            "name": "github.com/xdg-go/scram",
+            "purl": "",
+            "version": "v1.4.0"
+          },
+          {
+            "name": "github.com/xdg-go/stringprep",
+            "purl": "",
+            "version": "v1.0.4"
+          },
+          {
+            "name": "go.opentelemetry.io/auto/sdk",
+            "purl": "",
+            "version": "v1.2.1"
+          },
+          {
+            "name": "go.opentelemetry.io/contrib/bridges/otelzap",
+            "purl": "",
+            "version": "v0.21.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc",
+            "purl": "",
+            "version": "v0.23.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp",
+            "purl": "",
+            "version": "v0.23.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/log",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/metric",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/sdk",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/sdk/log",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/otel/trace",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
+            "name": "go.opentelemetry.io/proto/otlp",
+            "purl": "",
+            "version": "v1.11.1"
+          },
+          {
+            "name": "go.uber.org/atomic",
+            "purl": "",
+            "version": "v1.12.0"
+          },
+          {
+            "name": "go.uber.org/multierr",
+            "purl": "",
+            "version": "v1.11.0"
+          },
+          {
+            "name": "go.uber.org/zap",
+            "purl": "",
+            "version": "v1.28.0"
+          },
+          {
+            "name": "go.yaml.in/yaml/v2",
+            "purl": "",
+            "version": "v2.4.4"
+          },
+          {
+            "name": "go.yaml.in/yaml/v3",
+            "purl": "",
+            "version": "v3.0.6"
+          },
+          {
+            "name": "go.yaml.in/yaml/v4",
+            "purl": "",
+            "version": "v4.0.0"
+          },
+          {
+            "name": "golang.org/x/net",
+            "purl": "",
+            "version": "v0.63.0"
+          },
+          {
+            "name": "golang.org/x/oauth2",
+            "purl": "",
+            "version": "v0.37.0"
+          },
+          {
+            "name": "golang.org/x/sync",
+            "purl": "",
+            "version": "v0.25.0"
+          },
+          {
+            "name": "golang.org/x/sys",
+            "purl": "",
+            "version": "v0.51.0"
+          },
+          {
+            "name": "golang.org/x/term",
+            "purl": "",
+            "version": "v0.49.0"
+          },
+          {
+            "name": "golang.org/x/text",
+            "purl": "",
+            "version": "v0.44.0"
+          },
+          {
+            "name": "golang.org/x/time",
+            "purl": "",
+            "version": "v0.15.0"
+          },
+          {
+            "name": "gomodules.xyz/jsonpatch/v2",
+            "purl": "",
+            "version": "v2.5.0"
+          },
+          {
+            "name": "google.golang.org/genproto/googleapis/api",
+            "purl": "",
+            "version": "v0.0.0-20260928230214-8a89bd6388cc"
+          },
+          {
+            "name": "google.golang.org/genproto/googleapis/rpc",
+            "purl": "",
+            "version": "v0.0.0-20260928230214-8a89bd6388cc"
+          },
+          {
+            "name": "google.golang.org/grpc",
+            "purl": "",
+            "version": "v1.85.1"
+          },
+          {
+            "name": "google.golang.org/protobuf",
+            "purl": "",
+            "version": "v1.36.12"
+          },
+          {
+            "name": "gopkg.in/evanphx/json-patch.v4",
+            "purl": "",
+            "version": "v4.13.0"
+          },
+          {
+            "name": "gopkg.in/inf.v0",
+            "purl": "",
+            "version": "v0.9.1"
+          },
+          {
+            "name": "k8s.io/api",
+            "purl": "",
+            "version": "v0.37.4"
+          },
+          {
+            "name": "k8s.io/apiextensions-apiserver",
+            "purl": "",
+            "version": "v0.37.4"
+          },
+          {
+            "name": "k8s.io/apimachinery",
+            "purl": "",
+            "version": "v0.37.4"
+          },
+          {
+            "name": "k8s.io/client-go",
+            "purl": "",
+            "version": "v0.37.4"
+          },
+          {
+            "name": "k8s.io/klog/v2",
+            "purl": "",
+            "version": "v2.140.0"
+          },
+          {
+            "name": "k8s.io/kube-openapi",
+            "purl": "",
+            "version": "v0.0.0-20260821135717-be32def86098"
+          },
+          {
+            "name": "k8s.io/streaming",
+            "purl": "",
+            "version": "v0.37.4"
+          },
+          {
+            "name": "k8s.io/utils",
+            "purl": "",
+            "version": "v0.0.0-20261209134722-0fdc4ec4e9cd"
+          },
+          {
+            "name": "sigs.k8s.io/controller-runtime",
+            "purl": "",
+            "version": "v0.25.3"
+          },
+          {
+            "name": "sigs.k8s.io/json",
+            "purl": "",
+            "version": "v0.0.0-20260909141634-11ed52e25bc5"
+          },
+          {
+            "name": "sigs.k8s.io/randfill",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "sigs.k8s.io/structured-merge-diff/v6",
+            "purl": "",
+            "version": "v6.4.2"
+          },
+          {
+            "name": "sigs.k8s.io/yaml",
+            "purl": "",
+            "version": "v1.6.0"
+          },
+          {
+            "name": "stdlib",
+            "purl": "",
+            "version": "v1.27.5"
+          }
+        ],
+        "java": [],
+        "node": [],
+        "php": [],
+        "python": [],
+        "ruby": [],
+        "rust": []
+      },
+      "source": "upstream",
+      "summary": {
+        "dotnet": 0,
+        "freebsd": 38,
+        "go": 109,
+        "java": 0,
+        "node": 0,
+        "php": 0,
+        "python": 0,
+        "ruby": 0,
+        "rust": 0,
+        "total": 147
+      }
+    }
+  }
+}
